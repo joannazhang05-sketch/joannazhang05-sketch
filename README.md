@@ -1,16 +1,16 @@
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=42A770&width=435&lines=Hello+World!+Welcome!+%3C3)](https://git.io/typing-svg)
 ![f6a36b3497242571361f7cd9c078a78a](https://github.com/user-attachments/assets/dcad7089-42f1-47a1-a934-0e3c345348b8)
-[![T![Uploading f6a36b3497242571361f7cd9c078a78a.jpg…]()
-yping SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=78C065&width=435&lines=Hi!+Welcome!+My+name+is+Joanna+Zhang.+)](https://git.io/typing-svg)
 
-## A Little About Me <3
-My name is Joanna Zhang, and welcome to my Github! I'm currently a junior at Harvard, studying Statisitics: Data Science & Economics. A lot of my recent work has been guiding buisness ventures and answering questions through a statisitical analysis/ staitistical data science lens. My previous ventures have been working with 
-I'm currently working with Urban Institute to analyze which states they should partner with as they move from a gov't lens, but I've dome some more statistical analysis too! 
+## A Little About Me 𝜗𝜚
+Hi! I’m Joanna Zhang, a junior at Harvard University studying Statistics (Data Science track) and Economics. My recent work focuses on guiding business and policy decisions through rigorous statistical analysis and data science methods.
 
-## Languages and Skills 𝜗𝜚
-My current languages and libraries: Python, R, Pandas, pandas, sklearn, 
-Languages I am currently learning! 
+I’ve worked on projects that apply data-driven insights to real-world questions, particularly at the intersection of economics, public policy, and strategy. Currently, I’m collaborating with the Urban Institute to analyze which U.S. states they should partner with as they expand their work from a government-focused perspective. Alongside this, I’ve conducted a range of statistical analyses across different applied contexts.
 
-## Fun Facts
+## Languages and Skills 👩🏻‍💻
+My current languages and libraries:
+Languages I am currently learning! ![image]({(https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)})
+
+## Fun Facts 
 
 
 
