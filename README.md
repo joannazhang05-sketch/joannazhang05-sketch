@@ -8,15 +8,16 @@ My work centers on applying statistical modeling, data analysis, and economic re
 Currently, I’m working with the Urban Institute to evaluate and prioritize U.S. state partnerships as they expand beyond a purely government-focused lens. Alongside this, I’ve completed a range of applied statistical analyses across diverse domains.
 
 ## Languages and Skills 👩🏻‍💻
+Languages I commonly use in projects... 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
 
-Languages I'm still working on... 
+Languages I'm still working on 🌱... 
 
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 
 
-## Beyond the Code 
-Outside of data, I enjoy photography, drawing, and tennis, and I’m usually listening to Indie-Pop or R&B 🎧
+## Beyond the Code 🎧
+Outside of data, I enjoy photography, drawing, and tennis, and I’m usually listening to Indie-Pop or R&B 
 
 
 
