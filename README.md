@@ -2,16 +2,17 @@
 ![f6a36b3497242571361f7cd9c078a78a](https://github.com/user-attachments/assets/dcad7089-42f1-47a1-a934-0e3c345348b8)
 
 ## A Little About Me 𝜗𝜚
-Hi! I’m Joanna Zhang, a junior at Harvard University studying Statistics (Data Science track) and Economics. My recent work focuses on guiding business and policy decisions through rigorous statistical analysis and data science methods.
+Hi! I’m Joanna Zhang, a junior at Harvard University studying Statistics (Data Science track) and Economics. I’m interested in using data to inform high-impact decisions across business, policy, and strategy.
 
-I’ve worked on projects that apply data-driven insights to real-world questions, particularly at the intersection of economics, public policy, and strategy. Currently, I’m collaborating with the Urban Institute to analyze which U.S. states they should partner with as they expand their work from a government-focused perspective. Alongside this, I’ve conducted a range of statistical analyses across different applied contexts.
+My work centers on applying statistical modeling, data analysis, and economic reasoning to real-world problems. I’ve contributed to projects that translate complex data into actionable insights, particularly at the intersection of public policy and analytics.
+Currently, I’m working with the Urban Institute to evaluate and prioritize U.S. state partnerships as they expand beyond a purely government-focused lens. Alongside this, I’ve completed a range of applied statistical analyses across diverse domains.
 
 ## Languages and Skills 👩🏻‍💻
-My current languages and libraries:
-Languages I am currently learning! ![image]({(https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)})
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
 
-## Fun Facts 
 
+## Beyond the Code 
+Outside of data, I enjoy photography, drawing, and tennis, and I’m usually listening to Indie-Pop or R&B 🎧
 
 
 
