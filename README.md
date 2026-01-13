@@ -18,7 +18,7 @@ Languages I'm still working on 🌱...
 
 
 ## Beyond the Code 🎧
-Outside of data, I enjoy photography, drawing, and tennis, and I’m usually listening to Indie-Pop or R&B 
+Outside of data, I enjoy photography, drawing, tennis, hiking, visiting coastal towns, and I’m usually listening to Indie-Pop or R&B 
 
 
 
