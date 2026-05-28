@@ -2,10 +2,9 @@
 ![f6a36b3497242571361f7cd9c078a78a](https://github.com/user-attachments/assets/dcad7089-42f1-47a1-a934-0e3c345348b8)
 
 ## A Little About Me 𝜗𝜚
-Hi! I’m Joanna Zhang, a junior at Harvard University studying Statistics (Data Science track) and Economics. I’m interested in using data to inform high-impact decisions across business, policy, and strategy.
+Hi! I’m Joanna Zhang, a senior at Harvard University studying Statistics (Data Science track) and Economics. I’m interested in using data to inform high-impact decisions across business, policy, and strategy.
 
-My work centers on applying statistical modeling, data analysis, and economic reasoning to real-world problems. I’ve contributed to projects that translate complex data into actionable insights, particularly at the intersection of public policy and analytics.
-Currently, I’m working with the Urban Institute to evaluate and prioritize U.S. state partnerships as they expand beyond a purely government-focused lens. Alongside this, I’ve completed a range of applied statistical analyses across diverse domains.
+My work centers on applying statistical modeling, data analysis, and economic reasoning to real-world problems. I’ve contributed to projects that translate complex data into actionable insights, particularly at the intersection of statistics and economics. 
 
 ## Languages and Skills 👩🏻‍💻
 Languages I commonly use in projects... 
@@ -17,8 +16,6 @@ Languages I'm still working on 🌱...
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 
 
-## Beyond the Code 🎧
-Outside of data, I enjoy photography, drawing, tennis, hiking, visiting coastal towns, and I’m usually listening to Indie-Pop or R&B 
 
 
 
